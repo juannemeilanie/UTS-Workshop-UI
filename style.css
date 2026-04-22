@@ -1,0 +1,376 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:#0f172a;
+  color:#f1f5f9;
+  line-height:1.6;
+}
+
+h1,h2,h3,h4{
+  letter-spacing:0.5px;
+}
+
+p{
+  font-size:0.95rem;
+}
+
+.container{
+  width:90%;
+  max-width:1100px;
+  margin:auto;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 5%;
+  background:#020617;
+  position:sticky;
+  top:0;
+  z-index:100;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.nav-logo{
+  font-size:1.6rem;
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+.nav-logo span{
+  color:#22c55e;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:#94a3b8;
+  font-weight:500;
+  transition:.3s;
+}
+
+.nav-links a:hover{
+  color:#22c55e;
+}
+
+nav button{
+  background:#22c55e;
+  border:none;
+  padding:10px 18px;
+  border-radius:20px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+nav button:hover{
+  background:#16a34a;
+  transform:scale(1.05);
+}
+
+.top{
+  padding:100px 0;
+  height: 90vh;
+  text-align:left;
+  background: url('assets/olahraga.jpg') center/cover, 
+              rgba(0,0,0,0.6);
+  background-blend-mode:darken; 
+}
+
+.top h1{
+  font-size:2.8rem;
+  font-weight:700;
+  margin-bottom:20px;
+}
+
+.top p{
+  color:#94a3b8;
+  max-width:600px;
+  margin:auto;
+  margin-bottom:25px;
+}
+
+.btn-primary{
+  background:#22c55e;
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn-primary:hover{
+  background:#16a34a;
+  transform:translateY(-2px);
+}
+
+.publication{
+  padding:60px 0;
+  text-align:center;
+  background:#020617;
+}
+
+.publication h3{
+  font-size:1.4rem;
+  margin-bottom:10px;
+}
+
+.publication p{
+  color:#94a3b8;
+  margin-bottom:30px;
+}
+
+.logos{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+.logos img{
+  width:100px;
+  opacity:0.7;
+  transition:.3s;
+
+  filter: brightness(0) invert(1); /* bikin logo jadi putih */
+}
+
+.logos img:hover{
+  opacity:1;
+  transform:scale(1.05);
+}
+
+.feature{
+  padding:80px 0;
+  text-align:left;
+}
+
+.feature h3{
+  font-size:1.6rem;
+  margin-bottom:15px;
+}
+
+.feature p{
+  color:#94a3b8;
+  margin-bottom:20px;
+}
+
+.feature ul{
+  list-style:none;
+}
+
+.feature li{
+  margin:8px 0;
+}
+
+.feature-nutrisi{
+  padding:80px 0;
+  background-color: #020617;
+}
+
+.feature-nutrisi .container{
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.nutrisi-image{
+  width:50%;
+  height:500px;
+  background:url('assets/makanan.png') center/cover;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.nutrisi-text{
+  width:50%;
+}
+
+.nutrisi-text h3{
+  font-size:1.6rem;
+  margin-bottom:10px;
+}
+
+.nutrisi-text p{
+  color:#94a3b8;
+  margin-bottom:20px;
+}
+
+.konsultasi{
+  padding:80px 0;
+  text-align:left;
+}
+
+.konsultasi .container{
+  display:flex;
+  gap:40px;
+  align-items:center;
+}
+
+.konsultasi-text{
+  width:50%;
+  color:#94a3b8;
+  margin-bottom:20px;
+}
+
+.konsultasi-text h3{
+  font-size:1.6rem;
+  margin-bottom:10px;
+}
+
+.konsultasi-text p{
+  color:#94a3b8;
+  margin-bottom:20px;
+}
+
+.konsultasi-image{
+  width:50%;
+  height:300px;
+  background:url('assets/konsultasi.jpg') center/cover;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.4);
+}
+
+.btn-outline{
+  border:1px solid #22c55e;
+  background:transparent;
+  color:#22c55e;
+  padding:10px 20px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn-outline:hover{
+  background:#22c55e;
+  color:#000;
+  transform:translateY(-2px);
+}
+
+.testimonial{
+  padding:70px 0;
+  text-align:center;
+  background:#020617;
+}
+
+.testimonial h4{
+  margin-bottom:20px;
+}
+
+.testimonial p{
+  font-style:italic;
+  margin-bottom:15px;
+}
+
+.testimonial span{
+  color:#94a3b8;
+}
+
+.cards{
+  padding:80px 0;
+  text-align:center;
+}
+
+.card-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:30px;
+}
+
+.card-grid a{
+  background:#020617;
+  padding:15px;
+  border-radius:12px;
+  text-decoration:none;
+  color:#f1f5f9;
+  transition:.3s;
+  border:1px solid rgba(255,255,255,0.05);
+}
+
+.card-grid a:hover{
+  transform:translateY(-5px);
+  border-color:#22c55e;
+}
+
+.card-grid img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+}
+
+footer{
+  background:#020617;
+  padding:50px 0;
+}
+
+.footer-top{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+  margin-bottom:30px;
+}
+
+.footer-col-title{
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.footer a{
+  color:#94a3b8;
+  text-decoration:none;
+}
+
+.footer a:hover{
+  color:#22c55e;
+}
+
+.footer-bottom{
+  display:flex;
+  justify-content:space-between;
+  font-size:0.8rem;
+  color:#64748b;
+}
+
+@media(max-width:768px){
+  .nav-links{
+    display:none;
+  }
+
+  .feature-nutrisi .container{
+    flex-direction:column;
+  }
+
+  .nutrisi-image,
+  .feature-nutrisi-image,
+  .nutrisi-text{
+    width:100%;
+  }
+
+  .card-grid{
+    grid-template-columns:1fr;
+  }
+
+  .footer-top{
+    grid-template-columns:1fr;
+  }
+
+  .footer-bottom{
+    flex-direction:column;
+    gap:5px;
+    text-align:center;
+  }
+}
